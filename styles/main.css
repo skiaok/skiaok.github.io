@@ -1,0 +1,991 @@
+/* reset css */
+*{
+	margin: 0;
+	padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #ccc;
+      font-family: "Inter", sans-serif;
+      font-size: 16px; /*16px default*/
+      color: #000;
+}
+
+h1{
+    font-size: 150px; /*target / context = result */
+    font-weight:bold;
+    margin-bottom: 10px;
+}
+
+h2{
+    font-size: 2.125empx;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+h3{
+    font-size: 2em;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+p{
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+img{
+    max-width: 100%;
+}
+
+a:link{
+    color: red;
+    text-decoration: none;
+}
+
+a:visited{
+    color: orange;
+}
+
+a:hover{
+    color: #005aa5;
+    text-decoration: underline;
+}
+
+a:active{
+    color: darkorchid;
+}
+
+.container{
+    background-color: #fff;
+    Width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+header{
+    background-color: #fff;
+    flex: 1 1 100%;
+    height: 800px;
+}
+
+/* Title page css below (this is for each page) */
+
+.title_card{
+    color: #fff;
+    font-family: Bitcount Prop Single;
+    font-size: 160pt;
+    line-height: 0.8;
+    padding-top: 100px;
+    padding-bottom: 50px;
+    padding-right: 30px;
+    padding-left:30px;
+    letter-spacing: -0.05em;
+    font-kerning:auto;
+}
+
+/* Navigation Bar CSS Below */
+
+nav a:link, nav a:visited{
+color: #fff;
+text-decoration: none;
+padding: 5px 10px 50px 10px;
+margin-right: 30px;
+border-radius: 5px;
+display: block;
+}
+
+nav a:hover, nav a:active{
+    color: #ff0;
+}
+
+/* nav {
+    color: #fff;
+    background-color: #000;
+    flex: 1 0 100%;
+    height:100px;
+} */
+
+nav{
+    color: #fff;
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+    width: 100%;
+    max-height: 100px;
+    padding-top: 50px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: right;
+    padding: 20px;
+    font-weight:500;
+    font-size: 12pt;
+    /* padding order top, right, bottom, left */
+} 
+
+.logo_container{
+    display: flex;
+    align-items: top;
+    gap: 30px;
+    text-decoration: none;
+    color: #fff;
+    padding-left: 50px;
+}
+
+.logo{
+    height: 60px;
+    width: auto;
+    border-radius: 6px;
+}
+
+
+
+.logo_text{
+    font-size: 24px;
+    font-weight:500;
+    letter-spacing: 0.95;
+    padding-left: 20px;  
+    align-items: left;  
+    vertical-align: 20px;
+}
+
+/* END OF NAV CSS FROM ABOVE */
+
+/* General main CSS, applied for all pages */
+
+main{
+    background-color: #ff0;
+    flex: 1 1 66.67%; /*800px*/
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+main h1{
+    color:#fff
+}
+
+main ul{
+    margin-left: 30px;
+}
+
+/* ABOUT PAGE CSS BELOW */
+
+.about_header{
+    background-image: url(../images/ABOUT-COVER.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 800px;
+    width: 100%;
+}
+
+.about_header h1{
+    color: #000;
+    font-family: Bitcount Prop Single;
+    font-size: 200pt;
+    padding-top: 500px;
+    padding-bottom: 50px;
+    padding-right: 30px;
+    padding-left:30px;
+    letter-spacing: -0.05em;
+    font-kerning:auto;
+    margin-left: 30px;
+
+}
+
+.about_main{
+    background-color: #fff;    
+    width: 100%;
+    /* align-items: top; */
+    gap: 24px;
+    margin: 30px;
+    display: flex;
+    height: auto;
+}
+
+.about_image{
+    width: 400px;
+    height: auto;
+    align-items: top;
+    padding-left: 30px;
+    display: flex;
+}
+
+.about_main_h1{
+    color:#000;
+    font-size: clamp(2rem, 4vw + 1rem, 4.5rem);
+    font-weight: 800;
+    margin-left: 70px;
+    margin-top: 30px;
+}
+
+.about_main h2{
+    display: flex;
+    font-weight: bold;
+    font-size: 24pt;
+}
+
+
+.about_main p{
+    width: 100%;
+    display: flex;
+    
+}
+
+.education{
+    background-color: #08775D;
+    color: #FFFEE3;
+    padding: 30px;
+    width: 100%;
+}
+
+.education h1{
+    font-size: clamp(2rem, 4vw + 1rem, 4.5rem);
+    font-weight: 800;
+}
+
+.education h2{
+    font-size: 20pt;
+    font-weight: 600;
+}
+
+.education p{
+    font-size: 12pt;
+    font-weight: 400;
+}
+
+hr{
+   border:none;
+   height: 2px;
+   background-color: #FFFEE3;
+   width: 100%;
+   margin: 20px auto;
+}
+
+.achievements{
+    background-color: #DD0F98;
+    color: #fff;
+    padding: 30px;
+    width: 100%
+}
+
+.achievements h1{
+    font-size: clamp(2rem, 4vw + 1rem, 4.5rem);
+    font-weight: 800;
+}
+
+.achievements h2{
+    font-size: 20pt;
+    font-weight: 600;
+}
+
+.achievements p{
+    font-size: 12pt;
+    font-weight: 400;
+}
+
+.ms{
+    background-color: #02f;
+    color: #fff;
+    padding: 30px;
+    width: 100%
+}
+
+.ms h1{
+    font-size: clamp(2rem, 4vw + 1rem, 4.5rem);
+    font-weight: 800;
+}
+
+.ms p{
+    font-size: 24pt;
+    font-weight: 500;  
+}
+
+
+
+/* ABOUT PAGE CSS END FROM ABOVE */
+
+/* PORTFOLIO PAGE CSS BELOW */
+
+.portfolio{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.portfolio p{
+    text-align: center;
+}
+
+.portfolio_header{
+    background-image: url(../images/PROJECTS_COVER.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: auto;
+    height: 800px;
+    padding-top: 400px;
+    padding-bottom: 50px;
+    padding-left: 30px;
+}
+
+.portfolio_header h1{
+     color: #fff;
+    font-family: Bitcount Prop Single;
+    font-size: 150pt;
+    line-height: 0.8;
+    padding-top: 100px;
+    padding-bottom: 50px;
+    padding-right: 30px;
+    padding-left:30px;
+    letter-spacing: -0.05em;
+    font-kerning:auto;
+}
+
+.portfolio_main{
+    background-color: #FFF200;
+}
+
+.portfolio_main h1{
+    color: #000;
+    font-size: clamp(2rem, 4vw + 1rem, 4.5rem);
+    padding: 30px;
+}
+
+.portfolio_main p{
+    padding:30px;
+    padding-bottom:50px;
+    font-size: 1rem;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    margin: 0;
+
+
+}
+
+.p_graphic_design{
+    background-color: #FFBFFE;
+    Width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.p_graphic_design h1{
+    font-size: clamp(2rem, 4vw + 1rem, 4.5rem);
+    color:#0B4E3E;
+    display: block;
+}
+
+.p_graphic_design p{
+    display: flex;
+    font-size: 1rem;
+    width: 400px;
+    justify-content: center;
+    color:#0B4E3E;
+}
+
+.gd_project{
+    display: block;
+    justify-content: space-between;    
+    padding: 30px;
+    height: 600px;
+    width: auto;
+}
+
+.p_photography{
+    background-color: #000;
+    Width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.p_photography h1{
+    color: #fff;
+    font-size: clamp(2rem, 4vw + 1rem, 4.5rem);
+}
+
+.p_photography p{
+    color: #fff;
+    font-size:1rem;
+    padding:20px;
+}
+
+.p_advertising{
+    background-color: #E20540;
+    Width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.p_advertising h1{
+    color: #fff;
+    font-size: clamp(2rem, 4vw + 1rem, 4.5rem);
+}
+
+.p_advertising p{
+    color: #fff;
+    font-size: 1rem;
+    padding: 20px;
+}
+
+/* PORTFOLIO PAGE CSS END ABOVE */
+
+/* SLIDER CSS FOR IMAGE CAROUSEL */
+
+.slider_container{
+    padding: 2rem;
+    place-items: center;
+}
+
+.slider_wrapper{
+    position: relative;
+    max-width: 48rem;
+    margin: 0 auto;
+    place-items: center;
+}
+
+.slider{
+    display: flex;
+    aspect-ratio: 16 / 12;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+.ad_slider{
+    display: flex;
+    aspect-ratio: 4 / 5;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+.ph_slider{
+    display: flex;
+    aspect-ratio:3 / 5;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    place-items: center;
+}
+
+.slider img{
+    flex: 1 0 100%;
+    scroll-snap-align: start;
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+    height: 100%;
+}
+
+.slider_nav{
+    display: flex;
+    column-gap: 1rem;
+    position: absolute;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX (-50%);
+    z-index: 1;
+}
+
+.slider_nav a{
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: #fff;
+    opacity:0.75;
+    transition: opacity ease 250ms;
+}
+
+.slider_nav a:hover{
+    opacity: 1;
+}
+
+
+/* INDEX PAGE CSS BELOW */
+
+.index_main{
+    color: #fff;
+    font-weight:600;
+    background-image: url(../images/HOME-INTRO.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    object-fit: contain;
+    height: 800px;
+    padding: 30px;
+    width: 100%;
+}
+
+.index_main_h1{
+    font-weight: bolder;
+    font-size: 120px;
+    line-height: 0.8;
+}
+
+.index_main_p{
+    font-size: 80px;
+    padding-top: 200px;
+    line-height:100%;
+}
+
+.index_header{
+    font-size: 100px;
+    background-image: url(../images/HOMEPAGE-IMAGE.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    line-height: 180%;
+    padding-left:30px;
+    padding-top: 300px;
+    font-weight: bolder;
+}
+
+.index_header h1{
+    color: #fff;
+    font-family: Bitcount Prop Single;
+    font-size: 175pt;
+    line-height: 0.8;
+    padding-top: 100px;
+    padding-bottom: 50px;
+    padding-right: 30px;
+    padding-left:30px;
+    letter-spacing: -0.05em;
+    font-kerning:auto;
+}
+
+
+.index_nav{
+    color:#fff;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.index_explore{
+    background-color: #E20540;
+    padding: 30px;
+    width: 100%;
+    justify-content: space-around;
+}
+
+.index_explore h1{
+    color:#fff;
+    padding: 30px;
+    font-size: clamp(2rem, 4vw + 1rem, 4.5rem);
+    text-align: center;
+}
+
+.index_nav p{
+    text-align: center;
+    font-weight: 600;
+}
+
+.index_nav_icons{
+    height: 200px;
+    width: auto;
+    object-fit: cover;
+    padding: 20px;
+    display: flex;
+}
+
+/* END OF INDEX CSS FROM ABOVE */
+
+/* Contact CSS Below */
+
+.contact_main{
+    background-image: url(../images/CONTACT-COVER.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 800px;
+    width:auto;
+}
+
+.contact_main h1{
+    font-family: bitcount prop single;
+    padding-left: 30px;
+    padding-top: 30px;
+    font-size: 200px;
+}
+
+.contact_main ul{
+    color:#fff;
+    list-style: none;
+    justify-content: left;
+    padding-left: 10px;
+    font-weight:bold;
+    font-size: clamp(2rem, 4vw + 1rem, 80pt);
+    line-height: 0.9;
+    text-decoration: none;
+}
+
+.contact_main a:hover, a:active{
+        color: #ff0;
+        text-decoration: none;
+        
+}
+
+
+/* Sidebar & Footer CSS Below */
+
+aside{
+    background-color: #0ff;
+    flex: 1 1 33.33%; /*400px*/
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+footer{
+    color: #fff;
+    background-color: #000;
+    flex: 1 0 100%;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    font-weight: 500;
+    width: 100%;
+    font-size: 1rem;
+}
+
+
+
+
+/* css for tablet screens 800px or smaller */
+@media screen and (max-width: 800px) {
+
+/* TABLET TEMPLATE CSS */
+
+body{
+    background-color: #333;
+}
+
+header{
+    height: 100px;
+
+}
+
+nav{
+    max-height: 100%;
+    width: 100%;
+}
+
+nav a:link, nav a:visited{
+padding: 10px 20px 10px 20px;
+margin-right: 20px;
+}
+
+main{
+    flex: 1 1 60%;
+}
+
+aside{
+    flex: 1 1 40%;
+}
+
+
+/* TABLET INDEX PAGE CSS START BELOW */
+
+.logo_text{
+    line-height: 1;
+}
+
+
+.index_main{
+    color: #fff;
+    font-weight:600;
+    background-image: url(../images/HOME-INTRO.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    object-fit: contain;
+    height: 800px;
+    padding: 30px;
+    width: 100%;
+}
+
+.index_main_h1{
+    font-weight: bolder;
+    font-size: 80px;
+    line-height: 0.8;
+}
+
+.index_main_p{
+    font-size: 60px;
+    padding-top: 150px;
+    line-height:100%;
+}  
+
+.index_header{
+    background-image: url(../images/HOMEPAGE-IMAGE.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-weight: bolder;
+    height: 800px;
+}
+
+.index_header h1{
+    color: #fff;
+    font-family: Bitcount Prop Single;
+    font-size: 100pt;
+    line-height: 0.8;
+    padding-top: 200px;
+    padding-bottom: 30px;
+    padding-left:30px;
+    letter-spacing: -0.05em;
+    font-kerning:auto;
+}
+
+
+.index_nav{
+    flex-direction: column;
+    
+}
+
+.index_nav_icons{
+    flex-direction: column;
+    justify-content: center;
+    margin-left:auto;
+    margin-right: auto;
+    width: 50%;
+}
+
+.index_nav p{
+    text-align: center;
+    margin-left:auto;
+    margin-right: auto;
+    width: 50%;
+
+}
+
+/* TABLET INDEX PAGE CSS END FROM ABOVE */      
+
+/* TABLET ABOUT PAGE CSS */
+
+.about_header{
+    background-image: url(../images/ABOUT-COVER.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;   
+}
+
+.about_header h1{
+    color: #000;
+    font-family: Bitcount Prop Single;
+    font-size: 175px;
+    padding-top: 500px;
+    padding-bottom: 50px;
+    padding-right: 30px;
+    padding-left:30px;
+    letter-spacing: -0.05em;
+    font-kerning:auto;
+    }
+
+.about_main{
+    flex-direction: column;
+    width: auto;
+    margin-right: 30px;
+} 
+
+.about_main_h1{
+    text-align: left;
+}
+
+.about_main p{
+    width: 100%;
+}
+
+.about_image{
+    justify-content: center;
+    object-position: center;
+    width: fit-content;
+}
+
+/* END OF TABLET ABOUT PAGE CSS FROM ABOVE */
+
+/* TABLET CSS PORTFOLIO PAGE START */
+
+.portfolio_header{
+    background-image: url(../images/PROJECTS_COVER.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    width: auto;   
+}
+
+.portfolio_header h1{
+    font-size: 120px;
+}
+
+
+.portfolio_main p{
+    padding:30px;
+    padding-bottom:50px;
+    font-size: 1rem;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    width: 100%;
+}
+
+/* TABLET CONTACT CSS START BELOW */
+
+.contact_main h1{
+    font-family: bitcount prop single;
+    padding-left: 30px;
+    padding-top: 100px;
+    font-size: 120px;
+}
+
+/* TABLET CONTACT CSS END FROM ABOVE */
+
+/* END OF TABLET CSS RESPONSIVE DESIGN */
+}
+
+
+/* CSS FOR MOBILE 600PX */
+
+@media screen and (max-width: 600px) {
+
+/* MOBILE TEMPLATE CSS */
+
+body{
+    background-color: yellow;
+}
+
+header{
+    height:50px;
+}
+
+.container{
+    flex-direction: column;
+}
+
+nav ul{
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    display: block;
+}
+
+nav a:link, nav a:visited{
+padding: 20px 30px 20px 30px;
+margin-bottom: 10px;
+text-align: center;
+}
+
+main, aside{
+    padding: 20px;
+}
+
+footer{
+    text-align: center;
+}
+
+.about_header h1{
+    color: #000;
+    font-family: Bitcount Prop Single;
+    font-size: 150px;
+    padding-top: 500px;
+    padding-bottom: 30px;
+    padding-right: 30px;
+    padding-left:30px;
+    letter-spacing: -0.05em;
+    font-kerning:auto;
+    align-items: center;
+}
+
+/* MOBILE INDEX PAGE CSS START BELOW */
+
+.index_nav{
+    flex-direction: column;
+}
+
+.index_nav_icons{
+    flex-direction: column;
+}
+
+.index_nav p{
+    text-align: center;
+}
+
+
+
+/* MOBILE INDEX PAGE CSS END FROM ABOVE */
+
+
+
+/* MOBILE ABOUT PAGE CSS START BELOW */
+
+/* MOBILE ABOUT PAGE CSS END FROM ABOVE */
+
+
+
+/* MOBILE PORTFOLIO PAGE CSS START BELOW */
+.portfolio_header h1{
+    font-size: 100px;
+}
+
+/* MOBILE PORTFOLIO PAGE CSS END FROM ABOVE */
+
+/* MOBILE CONTACT CSS START BELOW */
+
+.contact_main{
+    height: 800px;
+}
+
+.contact_main h1{
+    font-family: bitcount prop single;
+    padding-left: 30px;
+    padding-top: 30px;
+    font-size: 100px;
+}
+
+.contact_main ul{
+    color:#fff;
+    list-style: none;
+    justify-content: left;
+    padding-left: 10px;
+    font-weight:bold;
+    font-size: clamp(2rem, 4vw + 1rem, 80pt);
+    line-height: 1;
+    text-decoration: none;
+    height: 600px;
+}
+
+/* MOBILE CONTACT CSS END FROM ABOVE */
+
+
+}
